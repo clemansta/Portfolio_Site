@@ -93,8 +93,14 @@ button:hover {
 
 .iframe .myFiles {
   border: 1px solid black; 
-  width: 80%; 
+  width: 100%; 
   height: 500px;
+}
+
+.pdf-container {
+  width: 100%;
+  border: none;
+  fill: #ffffff;
 }
 
 /* Slideshow Items */
